@@ -1,0 +1,222 @@
+frontend/
+├── .env
+├── .gitignore
+├── eslint.config.js
+├── FolderStructure.txt
+├── index.html
+├── package.json
+├── package-lock.json
+├── README.md
+├── tsconfig.app.json
+├── tsconfig.json
+├── tsconfig.node.json
+├── vite.config.ts
+│
+├── public/                          (has assets)
+│
+└── src/
+    ├── App.tsx
+    ├── index.css
+    ├── main.tsx
+    ├── vite-env.d.ts
+    │
+    ├── components/
+    │   ├── PrivateRoutes.tsx
+    │   │
+    │   ├── Authentication/
+    │   │   ├── ConfirmEmailContent.tsx
+    │   │   ├── DarkMode.tsx
+    │   │   ├── ForgotPasswordForm.tsx
+    │   │   ├── LockScreenContent.tsx
+    │   │   ├── LogoutContent.tsx
+    │   │   ├── ResetPasswordForm.tsx
+    │   │   ├── SignInForm.tsx
+    │   │   ├── SignUpForm.tsx
+    │   │   └── VerifyOtpForm.tsx
+    │   │
+    │   ├── Dashboard/
+    │   │   └── LMS/
+    │   │       ├── Announcements.tsx
+    │   │       ├── Courses.tsx
+    │   │       ├── PerformanceStats.tsx
+    │   │       ├── QuickAccess.tsx
+    │   │       ├── StatsCard.tsx
+    │   │       └── Welcome.tsx
+    │   │
+    │   ├── Layout/
+    │   │   ├── Footer.tsx
+    │   │   ├── Layout.tsx
+    │   │   ├── Header/
+    │   │   │   ├── AppsMenu.tsx
+    │   │   │   ├── DarkMode.tsx
+    │   │   │   ├── Fullscreen.tsx
+    │   │   │   ├── Notifications.tsx
+    │   │   │   ├── ProfileMenu.tsx
+    │   │   │   └── index.tsx
+    │   │   └── SidebarMenu/
+    │   │       └── index.tsx
+    │   │
+    │   ├── LMS/
+    │   │   ├── InstructorsTable.tsx
+    │   │   ├── CourseDetailsContent/
+    │   │   │   ├── CourseInstructor.tsx
+    │   │   │   ├── EnrolledStudents.tsx
+    │   │   │   ├── ManageReviews.tsx
+    │   │   │   ├── OverallReviews.tsx
+    │   │   │   └── index.tsx
+    │   │   ├── CoursesList/
+    │   │   │   └── CoursesListTable.tsx
+    │   │   ├── CreateCourseForm/
+    │   │   │   └── index.tsx
+    │   │   ├── EditCourseForm/
+    │   │   │   └── index.tsx
+    │   │   └── LessonPreviewContent/
+    │   │       └── index.tsx
+    │   │
+    │   ├── Settings/
+    │   │   ├── AccountSettingsForm.tsx
+    │   │   ├── ChangePasswordForm.tsx
+    │   │   ├── ConnectionsContent.tsx
+    │   │   ├── Nav.tsx
+    │   │   ├── PrivacyPolicyContent.tsx
+    │   │   └── TermsConditionsContent.tsx
+    │   │
+    │   └── UIElements/
+    │       ├── Accordion/
+    │       │   └── AccordionContent.tsx
+    │       ├── Alerts/
+    │       │   ├── AlertsWithIcon.tsx
+    │       │   ├── BGColorAlerts.tsx
+    │       │   ├── BGColorAlertsWithIcon.tsx
+    │       │   ├── BasicAlerts.tsx
+    │       │   ├── DismissingAlerts.tsx
+    │       │   └── OutlineAlerts.tsx
+    │       ├── Avatars/
+    │       │   ├── AvatarSizeRoundedCircle.tsx
+    │       │   ├── AvatarSizeSquareCircle.tsx
+    │       │   ├── ImageSizeRoundedCircle.tsx
+    │       │   └── ImageSizeSquareCircle.tsx
+    │       ├── Badges/
+    │       │   ├── Headings.tsx
+    │       │   └── PillBadges.tsx
+    │       ├── Breadcrumb/
+    │       │   └── BreadcrumbContent.tsx
+    │       ├── Buttons/
+    │       │   ├── BasicButtons.tsx
+    │       │   ├── BlockButtons.tsx
+    │       │   ├── OutlineButtons.tsx
+    │       │   └── ToggleButtons/
+    │       │       ├── BasicToggle.tsx
+    │       │       ├── CheckedState.tsx
+    │       │       ├── ColorsToggle.tsx
+    │       │       ├── DisabledState.tsx
+    │       │       ├── OnOffButton.tsx
+    │       │       └── index.tsx
+    │       ├── Dropdowns/
+    │       │   ├── DropdownStyle1.tsx
+    │       │   ├── DropdownStyle2.tsx
+    │       │   ├── DropdownStyle3.tsx
+    │       │   └── DropdownStyle4.tsx
+    │       ├── Modal/
+    │       │   └── LiveDemo.tsx
+    │       ├── Pagination/
+    │       │   ├── PaginationStyle1.tsx
+    │       │   └── PaginationStyle2.tsx
+    │       ├── Progress/
+    │       │   ├── Labels.tsx
+    │       │   └── Overview.tsx
+    │       ├── Spinner/
+    │       │   ├── AlignmentSpinner.tsx
+    │       │   ├── ButtonsSpinner.tsx
+    │       │   ├── ColorSpinner.tsx
+    │       │   ├── DefaultSpinner.tsx
+    │       │   ├── ProgressSpinner.tsx
+    │       │   ├── SizeSpinner.tsx
+    │       │   └── SpinnerWithCard.tsx
+    │       ├── Tabs/
+    │       │   ├── BasicTabs.tsx
+    │       │   └── IconTabs.tsx
+    │       ├── Tooltips/
+    │       │   ├── BottomTooltip.tsx
+    │       │   └── DefaultTooltip.tsx
+    │       └── Videos/
+    │           ├── VimeoRatio.tsx
+    │           ├── VimeoRatio21x9.tsx
+    │           ├── YouTubeRatio.tsx
+    │           └── YouTubeRatio21x9.tsx
+    │
+    ├── context/
+    │   └── AuthContext.tsx
+    │
+    ├── pages/
+    │   ├── BlankPage.tsx
+    │   ├── Help.tsx
+    │   ├── Invoice.tsx
+    │   ├── NotFound.tsx
+    │   │
+    │   ├── authentication/
+    │   │   ├── ConfirmEmail.tsx
+    │   │   ├── ForgotPassword.tsx
+    │   │   ├── LockScreen.tsx
+    │   │   ├── Logout.tsx
+    │   │   ├── ResetPassword.tsx
+    │   │   ├── SignIn.tsx
+    │   │   ├── SignUp.tsx
+    │   │   └── VerifyOtp.tsx
+    │   │
+    │   ├── dashboard/
+    │   │   ├── Announcements.tsx
+    │   │   ├── Lms.tsx
+    │   │   ├── MyCourses.tsx
+    │   │   ├── MyPurchases.tsx
+    │   │   ├── MyResults.tsx
+    │   │   └── TestReport.tsx
+    │   │
+    │   ├── lms/
+    │   │   ├── CourseDetails.tsx
+    │   │   ├── CoursesList.tsx
+    │   │   ├── CreateCourse.tsx
+    │   │   ├── EditCourse.tsx
+    │   │   ├── Instructors.tsx
+    │   │   ├── LessonPreview.tsx
+    │   │   ├── LiveTestPage.tsx
+    │   │   ├── TestCourseDetails.tsx
+    │   │   ├── TestInstructionsPage.tsx
+    │   │   ├── TestResultPage.tsx
+    │   │   └── VideoCoursePlayer.tsx
+    │   │
+    │   ├── profile/
+    │   │   ├── ProfileProjects.tsx
+    │   │   ├── ProfileTeams.tsx
+    │   │   └── UserProfile.tsx
+    │   │
+    │   ├── settings/
+    │   │   ├── AccountSettings.tsx
+    │   │   ├── ChangePassword.tsx
+    │   │   ├── Connections.tsx
+    │   │   ├── PrivacyPolicy.tsx
+    │   │   └── TermsConditions.tsx
+    │   │
+    │   └── ui-elements/
+    │       ├── Accordion.tsx
+    │       ├── Alerts.tsx
+    │       ├── Avatars.tsx
+    │       ├── Badges.tsx
+    │       ├── Breadcrumb.tsx
+    │       ├── Buttons.tsx
+    │       ├── Dropdowns.tsx
+    │       ├── Images.tsx
+    │       ├── Modal.tsx
+    │       ├── Pagination.tsx
+    │       ├── Progress.tsx
+    │       ├── Spinner.tsx
+    │       ├── Tabs.tsx
+    │       ├── Tooltips.tsx
+    │       ├── Typography.tsx
+    │       └── Videos.tsx
+    │
+    ├── services/
+    │   └── authService.ts
+    │
+    └── utils/
+        └── testStateManager.ts
